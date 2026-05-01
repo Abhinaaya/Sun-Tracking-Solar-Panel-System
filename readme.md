@@ -1,6 +1,6 @@
 # ☀️ Sun Tracking Solar Panel System
 
-[![Demo Video](https://img.shields.io/badge/Watch-Demo_Video-red?style=for-the-badge&logo=youtube)](YOUR_VIDEO_LINK_HERE)
+[![Demo Video]([https://img.shields.io/badge/Watch-Demo_Video-red?style=for-the-badge&logo=youtube](https://drive.google.com/file/d/178vqlB7g3sxEw7Z0QA-vxViTcyW6nHe9/view?usp=sharing))](YOUR_VIDEO_LINK_HERE)
 > *Click the badge above to watch the project demo video.*
 
 ## 📌 Overview
