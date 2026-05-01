@@ -81,4 +81,4 @@ The system uses Light Dependent Resistors (LDRs) to detect light intensity, mimi
 *   Integrating hardware components with software logic.
 
 ---
-*If you find this project interesting or helpful, feel free to star the repository!*
+
